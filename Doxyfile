@@ -25,6 +25,9 @@ SORT_MEMBER_DOCS       = NO
 GENERATE_HTML          = YES
 GENERATE_LATEX         = NO
 SEARCHENGINE           = YES
+# No Graphviz: include graphs add little to a C API and would make dot a
+# build dependency.
+HAVE_DOT               = NO
 
 QUIET                  = YES
 WARN_IF_UNDOCUMENTED   = YES
