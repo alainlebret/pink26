@@ -1,0 +1,11 @@
+# LeakSanitizer suppressions for `make asan`.
+#
+# Accepted rule: a leak on an internal abort (memory allocated
+# by admitted Pink code, then P26_LEGACY_ABORT) is accepted and documented.
+# Such paths are reachable only through an internal error, never through user
+# input.
+#
+# Only the Pink function that aborts in
+# lskelcurv_with_uint8_priority_aborts (tests/c/test_legacy_admission.c) is
+# listed. Do not add broad patterns.
+leak:lskelcurv

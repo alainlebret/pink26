@@ -1,0 +1,9 @@
+# Raw PGM samples (formats P5, P7, P8, P9, PC) of the fuzzer corpus: binary
+# data, not text. tests/check_encoding.sh skips the files git sees as
+# "binary" (git check-attr); every other file must be UTF-8.
+tests/fuzz/corpus/p5_2d.pgm binary
+tests/fuzz/corpus/p5_3d.pgm binary
+tests/fuzz/corpus/p7.pgm binary
+tests/fuzz/corpus/p8.pgm binary
+tests/fuzz/corpus/p9.pgm binary
+tests/fuzz/corpus/pc.pgm binary

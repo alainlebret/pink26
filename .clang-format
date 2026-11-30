@@ -1,0 +1,16 @@
+# Formatting of pink26-owned C code (see docs/CODING_STYLE.md, section 7).
+# Run `make format` to apply, `make format-check` to verify.
+BasedOnStyle: LLVM
+IndentWidth: 4
+ColumnLimit: 100
+# Function braces on their own line, all other braces attached.
+BreakBeforeBraces: Linux
+# One statement per line: bodies never share the line of their header.
+AllowShortFunctionsOnASingleLine: None
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AlignConsecutiveMacros: true
+PointerAlignment: Right
+# Include order is meaningful (feature-test macros, then system, then ours).
+SortIncludes: Never
+ReflowComments: true
