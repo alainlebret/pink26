@@ -1,5 +1,5 @@
 #!/bin/sh
-# Copyright pink26 contributors (2026)
+# Copyright Alain Lebret (2026)
 #
 # This software is an image processing library whose purpose is to be
 # used primarily for research and teaching.

@@ -6,6 +6,8 @@ Digital topology for teaching: a C11 + Python rewrite of Pink, the image-process
 
 CeCILL (see `LICENSE`).
 
+The code written for pink26 is Copyright Alain Lebret (2026). The files taken from Pink keep their original copyright notice (Copyright ESIEE): the admitted modules of `src/legacy/` and the headers of `src/legacy/include/` carry a "Repris de Pink" line naming their source file and Pink commit; the frozen copies of `tests/oracle/pink_ref/` are listed in `tests/oracle/pink_ref/VENDORED.txt`.
+
 ## Credits
 
 Based on Pink by Michel Couprie, Gilles Bertrand and the Pink contributors (https://github.com/hugues-talbot/pink).
