@@ -211,6 +211,7 @@ DOXYGEN ?= doxygen
 P26_VERSION := $(shell sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)
 docs:
 	rm -rf build/docs
+	mkdir -p build/docs
 	P26_VERSION=$(P26_VERSION) $(DOXYGEN) Doxyfile
 
 clean:
