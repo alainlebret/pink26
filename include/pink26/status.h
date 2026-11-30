@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Status codes and error messages.
  *
  * Every pink26 function that can fail returns a p26_status. On failure it
@@ -47,14 +48,14 @@ to use, propagate or modify any covered work.
 
 #include <stdint.h>
 
-/* Portability switch: storage class of the thread-local error buffer. */
+/** Portability switch: storage class of the thread-local error buffer. */
 #if defined(_MSC_VER)
 #define P26_THREAD_LOCAL __declspec(thread)
 #else
 #define P26_THREAD_LOCAL _Thread_local
 #endif
 
-/*
+/**
  * Portability switch: marks a printf-like function so that GCC and Clang
  * check its format string against its arguments (-Wformat). fmt_index is
  * the position of the format parameter, args_index that of the "...",

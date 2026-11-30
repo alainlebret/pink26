@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Distance maps of binary images.
  *
  * The distance of an object point to the background is the length of the

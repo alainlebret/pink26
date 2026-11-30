@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * End points, curve points and junction points of a binary image.
  *
  * These three selectors read the shape of a thin object, such as a

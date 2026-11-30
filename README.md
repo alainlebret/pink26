@@ -108,6 +108,7 @@ make check-release # strict warnings at -O3 -DNDEBUG (Release flags)
 make oracle        # compare against the frozen Pink reference
 make fuzz FUZZ_CC=clang FUZZ_SECONDS=60   # libFuzzer (needs LLVM clang, see below)
 make format-check  # clang-format check (make format to apply)
+make docs          # C API reference (Doxygen) in build/docs/html/index.html
 
 uv venv && source .venv/bin/activate
 uv pip install ".[test]"

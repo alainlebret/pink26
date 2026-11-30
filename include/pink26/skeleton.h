@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Homotopic skeletons of binary images.
  *
  * A point of the object is simple when removing it does not change the

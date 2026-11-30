@@ -48,6 +48,15 @@ jobs:
           sudo locale-gen fr_FR.UTF-8
           locale -a
 
+      # Doxygen fails on any undocumented public symbol (WARN_AS_ERROR in
+      # Doxyfile). The pages are only built, not published.
+      - name: API documentation check (Ubuntu)
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get install -y doxygen
+          doxygen --version
+          make docs
+
       # Strict warnings at -O3 -DNDEBUG, as the CMake Release build compiles.
       - name: Release-flags warning check
         run: make check-release

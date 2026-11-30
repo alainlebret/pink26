@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Topological numbers, simple points and point types of binary images.
  *
  * Definitions (Bertrand 1994, "Simple points, topological numbers and

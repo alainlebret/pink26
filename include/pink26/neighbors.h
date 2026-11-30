@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Neighborhoods of digital topology on the square and cubic grids.
  *
  * In 2D a pixel has 4 neighbors sharing an edge with it, or 8 neighbors

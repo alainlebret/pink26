@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Topological watershed of grayscale images ([CB97], [Ber05], [CNB05]).
  *
  * Think of a grayscale image F as a relief: dark points are low, bright

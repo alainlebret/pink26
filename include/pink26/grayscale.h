@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Homotopic operators on grayscale images: thinning, thickening, homotopic
  * kernel and lambda-kernel ([BEC97], [CBB01]).
  *

@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Reading and writing the Pink image formats.
  *
  * Pink extends the netpbm PGM format. A file is a text header followed by
@@ -109,7 +110,7 @@ p26_status p26_read_pink_file(const char *path, p26_image **out);
  * Format by type: U8 -> P5 (maximum value 255), I32 -> P8 (4294967295,
  * Pink's convention), F32 -> P9 and F64 -> PC (0). Dimensions are written
  * "rs cs" for a 2D image and "rs cs ds" for a 3D image, even when ds == 1.
- * A "#xdim v" (then #ydim, and #zdim for a 3D image only) comment line is
+ * A `#xdim v` (then `#ydim`, and `#zdim` for a 3D image only) comment line is
  * written for each voxel size that differs from 1.0, with "%.17g" in the C
  * locale so that the value reads back exactly. voxel[2] of a 2D image is
  * never written: a 2D image always reads back with voxel[2] = 1.0. Raw data

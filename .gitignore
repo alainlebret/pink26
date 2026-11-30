@@ -12,6 +12,7 @@ __pycache__/
 .hypothesis/
 .DS_Store
 wheelhouse/
+release-assets/
 _skbuild/
 .superpowers/
 

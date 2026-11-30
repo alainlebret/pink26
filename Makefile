@@ -31,7 +31,7 @@ ASAN_OBJS = $(patsubst src/%.c,build-asan/obj/%.o,$(SRCS))
 TEST_BINS      = $(patsubst tests/c/%.c,build/tests/%,$(TESTS))
 ASAN_TEST_BINS = $(patsubst tests/c/%.c,build-asan/tests/%,$(TESTS))
 
-.PHONY: all test asan check-release oracle check-oracle-prefix exhaustive fuzz format format-check check-encoding clean
+.PHONY: all test asan check-release oracle check-oracle-prefix exhaustive fuzz format format-check check-encoding docs clean
 
 all: build/libpink26.a
 
@@ -204,6 +204,14 @@ format-check:
 # Every file is valid UTF-8, without BOM, U+FFFD or mojibake (see tests/check_encoding.sh).
 check-encoding:
 	sh tests/check_encoding.sh
+
+# C API reference (Doxygen) in build/docs/html/index.html; fails on any
+# undocumented public symbol (see Doxyfile).
+DOXYGEN ?= doxygen
+P26_VERSION := $(shell sed -n 's/^version = "\(.*\)"/\1/p' pyproject.toml)
+docs:
+	rm -rf build/docs
+	P26_VERSION=$(P26_VERSION) $(DOXYGEN) Doxyfile
 
 clean:
 	rm -rf build build-asan build-fuzz build-release

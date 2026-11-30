@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * Parallel thinning of binary images: critical kernels and two classic 2D
  * thinnings.
  *

@@ -83,7 +83,9 @@ directory already namespaces them); C symbols do (`p26_image_alloc`,
 
 - Every public function has a Doxygen comment in its header: what it does,
   each parameter, the return value, every status it can return, and its
-  complexity when not obvious.
+  complexity when not obvious. Every public header has a `/** @file */`
+  comment on its role (after the license), and every public macro a `/** */`
+  comment: `make docs` (Doxygen) fails on any undocumented public symbol.
 - Comments explain **why** and the **mathematics**, not what the next line
   does. Topology code cites its source precisely, e.g.
   `/* Bertrand 1994, Def. 3: p is simple iff T(p) = T'(p) = 1. */`.

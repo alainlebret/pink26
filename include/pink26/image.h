@@ -33,7 +33,8 @@ but note that nothing other than this License grants you permission
 to use, propagate or modify any covered work.
 */
 
-/*
+/**
+ * @file
  * The image descriptor shared by every pink26 operator.
  *
  * A p26_image is a 2D or 3D array of pixels stored contiguously, x varying
