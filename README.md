@@ -8,7 +8,7 @@ C API reference: https://alainlebret.github.io/pink26/ (built with `make docs`).
 
 CeCILL (see `LICENSE`).
 
-The code written for pink26 is Copyright Alain Lebret (2026). The files taken from Pink keep their original copyright notice (Copyright ESIEE): the admitted modules of `src/legacy/` and the headers of `src/legacy/include/` carry a "Repris de Pink" line naming their source file and Pink commit; the frozen copies of `tests/oracle/pink_ref/` are listed in `tests/oracle/pink_ref/VENDORED.txt`.
+The code written for pink26 is copyright Alain Lebret (2026). The files taken from Pink keep their original copyright notice (Copyright ESIEE): the admitted modules of `src/legacy/` and the headers of `src/legacy/include/` carry a "Repris de Pink" line naming their source file and Pink commit; the frozen copies of `tests/oracle/pink_ref/` are listed in `tests/oracle/pink_ref/VENDORED.txt`.
 
 ## Credits
 
@@ -39,7 +39,7 @@ Simple points of a binary image (Bertrand 1994), here with 8-connectivity:
 import pink26
 
 image = pink26.io.read("dot.pgm")                    # any nonzero value is object
-simple = pink26.topology.simple_points(image, 8)    # bool array, same shape
+simple = pink26.topology.simple_points(image, 8)     # bool array, same shape
 print(int(simple.sum()), "simple points")            # 0: an isolated pixel is not simple
 ```
 
@@ -66,10 +66,10 @@ import pink26
 
 rows, cols = np.mgrid[:21, :21]
 disk = (rows - 10) ** 2 + (cols - 10) ** 2 <= 64      # radius 8, centered at (10, 10)
-dist = pink26.distance.distance_map(disk)            # squared Euclidean distance to the background
-print(int(dist[10, 10]), "at the center")            # 65
-skeleton = pink26.skeleton.ultimate_skeleton(disk, 8)   # 8-connectivity, bool array
-print(np.argwhere(skeleton))                         # [[10 10]]
+dist = pink26.distance.distance_map(disk)             # squared Euclidean distance to the background
+print(int(dist[10, 10]), "at the center")             # 65
+skeleton = pink26.skeleton.ultimate_skeleton(disk, 8) # 8-connectivity, bool array
+print(np.argwhere(skeleton))                          # [[10 10]]
 ```
 
 Parallel thinning with critical kernels: the symmetric version keeps a small core, the asymmetric one reaches a point (in 3D, pink26 corrects defects of Pink, see the docstring of `parallel_skeleton`):
