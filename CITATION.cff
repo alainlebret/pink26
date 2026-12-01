@@ -8,8 +8,8 @@ abstract: >-
   homotopic grayscale operators, topological watershed and distance maps.
   It is a rewrite of Pink, the image-processing library of Michel Couprie
   and Gilles Bertrand (ESIEE).
-version: 0.1.0
-date-released: 2026-11-30
+version: 0.1.1
+date-released: 2026-12-01
 license: CECILL-2.0
 repository-code: "https://github.com/alainlebret/pink26"
 url: "https://github.com/alainlebret/pink26"

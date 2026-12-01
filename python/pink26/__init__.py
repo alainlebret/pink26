@@ -53,7 +53,7 @@ watershed
 from pink26 import distance, grayscale, io, skeleton, topology, watershed
 from pink26._errors import Pink26Error
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 __all__ = [
     "distance",

@@ -4,7 +4,7 @@ build-backend = "scikit_build_core.build"
 
 [project]
 name = "pink26"
-version = "0.1.0"
+version = "0.1.1"
 description = "Image processing and digital topology for teaching (C11 core, NumPy interface)"
 readme = "README.md"
 requires-python = ">=3.10"

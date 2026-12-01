@@ -105,7 +105,7 @@ def test_errors(tmp_path):
 
 
 def test_package_metadata():
-    assert pink26.__version__ == "0.1.0"
+    assert pink26.__version__ == "0.1.1"
     assert issubclass(Pink26Error, ValueError)
 
 
