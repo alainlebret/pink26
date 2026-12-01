@@ -40,6 +40,7 @@ classifiers = [
 
 [project.urls]
 Homepage = "https://github.com/alainlebret/pink26"
+Documentation = "https://alainlebret.github.io/pink26/"
 Source = "https://github.com/alainlebret/pink26"
 Issues = "https://github.com/alainlebret/pink26/issues"
 

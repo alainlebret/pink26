@@ -2,6 +2,8 @@
 
 Digital topology for teaching: a C11 + Python rewrite of Pink, the image-processing library by Michel Couprie, Gilles Bertrand (ESIEE), and many contributors.
 
+C API reference: https://alainlebret.github.io/pink26/ (built with `make docs`).
+
 ## License
 
 CeCILL (see `LICENSE`).
